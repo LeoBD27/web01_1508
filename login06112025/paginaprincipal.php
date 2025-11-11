@@ -18,6 +18,9 @@
     <title>Document</title>
 </head>
 <body>
+    <h1>Mi Pagina de Inicio</h1>
+
+    <button onclick="location.herf='./logica/session_destroy.php'" >Salir</button>
     
 </body>
 </html>
