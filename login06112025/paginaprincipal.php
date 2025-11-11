@@ -1,3 +1,15 @@
+<?php
+    session_start();
+    include '/Logica/Conexion.php';
+    $usuario=$SESSION['username'];
+
+    if(!isset($usuario)){
+        header("location: ./index.php");
+    }else{
+
+
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,3 +21,7 @@
     
 </body>
 </html>
+
+<?php
+}
+?>

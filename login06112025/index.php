@@ -9,7 +9,7 @@
 
     <h1>Login</h1>
     <br>
-    <form action="./Logica/ValidarLogin.php">
+    <form action="./Logica/ValidarLogin.php" method="POST" >
         <label for="NombreUser">Nombre de Usuario</label>
             <input type="text" name="nombre_usuario" require>
         <br>

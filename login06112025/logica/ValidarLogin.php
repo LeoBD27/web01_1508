@@ -1,6 +1,6 @@
 <?php
 session_start();
- include ('./conexion.php');    
+ include ('./Conexion.php');    
  $usuario = $_POST['nombre_usuario'];
  $password =$_POST['password'];
 
@@ -12,7 +12,7 @@ $array=mysqli_fetch_array($consulta);
 
 if( $array['contar']>0){
 
-    $_SESSION("usuarios")=$
+    $_SESSION("usuarios")=$usuario;
 
     header("location: ../paginaPrincipal.php");
 

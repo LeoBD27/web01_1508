@@ -9,3 +9,4 @@ CREATE TABLE `users` (
     UNIQUE KEY `username` (`username`)
 );
 
+INSERT INTO `login_db`.`users` (`username`, `password`) VALUES ('Julio', 'GODSOCER7');
